@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Israël — Atlas vivant</title>
+    <meta
+      name="description"
+      content="Israël — une vitrine éditoriale en français sur l’histoire, la culture, l’innovation, le tourisme et la géographie d’Israël."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="grain"></div>
+    <header class="hero" id="top">
+      <nav class="nav">
+        <div class="brand">Israël</div>
+        <button class="btn btn-glass" data-scroll="#histoire">Explorer</button>
+      </nav>
+
+      <div class="hero-content reveal">
+        <p class="kicker">Atlas vivant · Édition française</p>
+        <h1>Israël</h1>
+        <p class="lead">
+          Un parcours visuel sur l’histoire, la culture, la géographie, l’innovation et les voyages,
+          présenté de manière factuelle, nuancée et respectueuse.
+        </p>
+
+        <div class="cta-grid">
+          <button class="btn btn-primary" data-scroll="#histoire">Histoire</button>
+          <button class="btn btn-outline" data-scroll="#culture">Culture</button>
+          <button class="btn btn-neo" data-scroll="#innovation">Innovation</button>
+          <button class="btn btn-soft" data-scroll="#tourisme">Tourisme</button>
+          <button class="btn btn-slice" data-scroll="#geographie">Géographie</button>
+          <button class="btn btn-shine" data-scroll="#repere">Repères clés</button>
+        </div>
+      </div>
+
+      <div class="scroll-indicator">↓ défiler</div>
+    </header>
+
+    <main>
+      <section id="histoire" class="panel reveal">
+        <div class="panel-title">Histoire</div>
+        <h2>Une terre de continuités, de ruptures et de récits multiples</h2>
+        <p>
+          L’histoire d’Israël s’inscrit dans un espace traversé depuis l’Antiquité. Après différentes
+          dominations historiques, l’État d’Israël est proclamé en 1948. Depuis, le pays s’est construit
+          dans un contexte régional complexe, avec des dimensions politiques, sociales et culturelles qui
+          évoluent en permanence. Comprendre cette histoire implique de tenir compte de la diversité des
+          mémoires, des migrations et des réalités contemporaines.
+        </p>
+        <div class="button-row">
+          <button class="btn btn-primary" data-scroll="#repere">Chronologie</button>
+          <button class="btn btn-outline" data-scroll="#culture">Voir la société</button>
+        </div>
+      </section>
+
+      <section id="culture" class="panel panel-alt reveal">
+        <div class="panel-title">Culture</div>
+        <h2>Une mosaïque de langues, de cuisines, de sons et de créations</h2>
+        <p>
+          La scène culturelle israélienne combine des influences moyen-orientales, méditerranéennes,
+          européennes, nord-africaines et plus larges. Hébreu et arabe y coexistent, aux côtés d’autres
+          langues parlées par les diasporas. Musique, cinéma, design, littérature et gastronomie témoignent
+          d’un dialogue constant entre traditions et modernité.
+        </p>
+        <div class="chip-list">
+          <span>Musique contemporaine</span>
+          <span>Cinéma international</span>
+          <span>Architecture moderniste</span>
+          <span>Scènes culinaires</span>
+        </div>
+      </section>
+
+      <section id="innovation" class="panel reveal">
+        <div class="panel-title">Innovation</div>
+        <h2>Technologies, recherche et écosystèmes entrepreneuriaux</h2>
+        <p>
+          Israël est reconnu pour son dynamisme technologique, notamment dans les logiciels, la cybersécurité,
+          l’agritech, les technologies médicales et la gestion de l’eau. Les collaborations entre universités,
+          laboratoires et entreprises favorisent l’émergence de solutions appliquées à des enjeux globaux.
+        </p>
+        <div class="stats">
+          <article><strong>R&D</strong><span>Investissements soutenus</span></article>
+          <article><strong>Startups</strong><span>Écosystème dense et exportateur</span></article>
+          <article><strong>Santé & eau</strong><span>Innovations d’intérêt international</span></article>
+        </div>
+      </section>
+
+      <section id="tourisme" class="panel panel-image reveal">
+        <div class="panel-title">Tourisme</div>
+        <h2>Des paysages contrastés sur un territoire compact</h2>
+        <p>
+          De la Méditerranée au désert du Néguev, d’anciens centres urbains aux réserves naturelles,
+          le pays propose une grande variété d’expériences. Jérusalem, Tel-Aviv, Haïfa, Nazareth,
+          la mer Morte, Eilat ou la Galilée illustrent des ambiances géographiques et culturelles distinctes.
+        </p>
+        <div class="button-row">
+          <button class="btn btn-soft" data-scroll="#geographie">Carte rapide</button>
+          <button class="btn btn-shine" data-scroll="#top">Retour en haut</button>
+        </div>
+      </section>
+
+      <section id="geographie" class="panel reveal">
+        <div class="panel-title">Géographie</div>
+        <h2>Entre littoral, vallées, hauts plateaux et zones arides</h2>
+        <p>
+          Le territoire présente des reliefs variés: plaine côtière, collines centrales, vallée du Jourdain,
+          désert du Néguev et ouverture sur la mer Rouge. Le climat est majoritairement méditerranéen au nord
+          et plus désertique au sud. Cette diversité influence les modes de vie, l’agriculture, le tourisme
+          et les politiques de gestion de l’eau.
+        </p>
+        <div class="map-abstract" aria-hidden="true">
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="dot"></div>
+          <div class="line"></div>
+        </div>
+      </section>
+
+      <section id="repere" class="panel panel-final reveal">
+        <div class="panel-title">Repères clés</div>
+        <h2>Un aperçu synthétique</h2>
+        <ul>
+          <li>Capitale déclarée par l’État: Jérusalem (statut internationalement débattu).</li>
+          <li>Principales langues: hébreu et arabe.</li>
+          <li>Façade maritime: Méditerranée et accès à la mer Rouge.</li>
+          <li>Économie diversifiée avec un fort secteur technologique.</li>
+        </ul>
+        <div class="button-row">
+          <button class="btn btn-primary" data-scroll="#top">Recommencer la visite</button>
+          <a class="btn btn-outline" href="https://fr.wikipedia.org/wiki/Isra%C3%ABl" target="_blank" rel="noopener">Sources générales</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 · Israël · Site éditorial en français</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
